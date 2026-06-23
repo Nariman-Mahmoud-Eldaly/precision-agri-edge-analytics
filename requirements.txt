@@ -3,3 +3,8 @@ supervision
 opencv-python
 matplotlib
 torch
+numpy
+pyyaml
+pillow
+pytest (for running tests)
+cv2 (for vizualization in the example)
