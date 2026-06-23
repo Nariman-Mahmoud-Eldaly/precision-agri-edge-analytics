@@ -1,0 +1,18 @@
+# Ignore local datasets
+data/
+datasets/
+sugarbeet_raw/
+
+# Ignore heavy ML model checkpoints & weights
+*.pt
+*.pth
+*.onnx
+*.engine
+runs/
+weights/
+
+# Ignore virtual environments and OS junk
+venv/
+.env
+.DS_Store
+__pycache__/
